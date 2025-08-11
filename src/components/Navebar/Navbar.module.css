@@ -1,0 +1,37 @@
+.Nav-container {
+  background-color: #222;
+  padding: 16px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.Nav-container ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.Nav-container li {
+  margin: 0 20px;
+}
+
+.Nav-container a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.Nav-container .active {
+  background: #fff;
+  color: #222;
+  font-weight: bold;
+}
+
+.Nav-container a:hover {
+  background: #444;
+  color: white;
+}

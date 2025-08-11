@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.contact-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 28px 20px;
+  border: 2px solid #222;
+  border-radius: 12px;
+  background: #fafafa;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.contact-list {
+  margin-top: 24px;
+}
+
+.contact-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.contact-label {
+  font-weight: bold;
+  color: #222;
+  min-width: 90px;
+}
+
+.contact-value {
+  color: #444;
+  text-align: right;
+  word-break: break-word;
+  max-width: 220px;
+}
